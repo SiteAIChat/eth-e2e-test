@@ -1,0 +1,68 @@
+---
+const { items = [] } = Astro.props;
+---
+
+<section id="portfolio" class="relative py-24 lg:py-32 bg-gradient-to-b from-gray-50 to-white overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <div class="inline-flex items-center gap-2 px-4 py-2 bg-secondary-100/80 rounded-full mb-6">
+        <span class="text-sm font-semibold text-secondary-700">Our Work</span>
+      </div>
+      <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight">
+        Featured Projects
+      </h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+      <div class="group relative">
+        <div class="absolute -inset-2 bg-gradient-to-r from-primary-500 to-primary-400 rounded-3xl opacity-0 group-hover:opacity-100 blur-lg transition-opacity duration-500"></div>
+        <div class="relative bg-white rounded-3xl overflow-hidden shadow-lg shadow-gray-100 border border-gray-100 hover:border-transparent transition-all duration-500">
+          <div class="aspect-video bg-gradient-to-br from-primary-50 to-primary-100 flex items-center justify-center p-8 overflow-hidden">
+            <img
+              src="https://essentialtechhelp.com/wp-content/uploads/2023/01/2-1.png"
+              alt="ChallengeLaunchToolkit.com project"
+              class="w-full object-contain group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+            />
+          </div>
+          <div class="p-8">
+            <h2 class="font-display text-xl font-bold text-gray-900">
+              Check out our work on ChallengeLaunchToolkit.com
+            </h2>
+            <div class="mt-4 flex items-center gap-2 text-primary-500 font-semibold text-sm group-hover:gap-3 transition-all duration-300">
+              <span>View Project</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="group relative">
+        <div class="absolute -inset-2 bg-gradient-to-r from-secondary-500 to-secondary-400 rounded-3xl opacity-0 group-hover:opacity-100 blur-lg transition-opacity duration-500"></div>
+        <div class="relative bg-white rounded-3xl overflow-hidden shadow-lg shadow-gray-100 border border-gray-100 hover:border-transparent transition-all duration-500">
+          <div class="aspect-video bg-gradient-to-br from-secondary-50 to-secondary-100 flex items-center justify-center p-8 overflow-hidden">
+            <img
+              src="https://essentialtechhelp.com/wp-content/uploads/2023/01/1.png"
+              alt="DigitalWayfinders.com project"
+              class="w-full object-contain group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+            />
+          </div>
+          <div class="p-8">
+            <h2 class="font-display text-xl font-bold text-gray-900">
+              Check out our work on DigitalWayfinders.com
+            </h2>
+            <div class="mt-4 flex items-center gap-2 text-secondary-500 font-semibold text-sm group-hover:gap-3 transition-all duration-300">
+              <span>View Project</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

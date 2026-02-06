@@ -1,0 +1,39 @@
+---
+const { items = [] } = Astro.props;
+---
+
+<section class="relative py-24 lg:py-32 bg-gradient-to-br from-primary-600 via-primary-700 to-secondary-700 overflow-hidden">
+  <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImdyaWQiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTSA2MCAwIEwgMCAwIDAgNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjA1KSIgc3Ryb2tlLXdpZHRoPSIxIi8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCBmaWxsPSJ1cmwoI2dyaWQpIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIi8+PC9zdmc+')] opacity-50"></div>
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-white/5 rounded-full blur-3xl"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+        Do What You Do Best We'll Handle The Rest
+      </h2>
+      <p class="mt-6 text-lg text-primary-100 leading-relaxed">
+        On demand helpdesk support is important for small business owners to invest in because it provides them with access to professional technical support when they need it. This can help them quickly resolve technical issues and keep their business running smoothly.
+      </p>
+      <p class="mt-4 text-lg text-primary-100 leading-relaxed">
+        Additionally, having a helpdesk support service can help small business owners save time and money by providing them with access to expert advice and assistance, rather than needing to hire a full-time IT staff.
+      </p>
+      <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+        <a
+          href="#contact"
+          class="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-primary-700 bg-white rounded-2xl hover:bg-primary-50 transition-all duration-300 shadow-xl hover:-translate-y-0.5"
+        >
+          Get Support Now
+          <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+          </svg>
+        </a>
+        <a
+          href="#contact"
+          class="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-white border-2 border-white/30 rounded-2xl hover:bg-white/10 transition-all duration-300 hover:-translate-y-0.5"
+        >
+          Book A Call
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
